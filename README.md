@@ -43,8 +43,7 @@ An AI-powered tool designed to objectively assess student spoken self-introducti
 
 1.  **Clone the Repository**
     ```bash
-    git clone <repository-url>
-    cd NIRMAN
+    git clone https://github.com/TanmayMishra3124/Nirman_CaseStudy.git
     ```
 
 2.  **Create a Virtual Environment**
