@@ -1,0 +1,40 @@
+DEPLOYMENT GUIDE: LOCAL SERVER
+
+1. Prerequisites
+   Ensure you have the following installed:
+   - Python 3.9 or higher
+   - Git
+   - pip
+
+2. Clone Repository
+   Open your terminal and run:
+   git clone <your-repository-url>
+   cd NIRMAN
+
+3. Setup Virtual Environment
+   It is recommended to use a virtual environment.
+   
+   Mac/Linux:
+   python3 -m venv venv
+   source venv/bin/activate
+
+   Windows:
+   python -m venv venv
+   venv\Scripts\activate
+
+4. Install Dependencies
+   pip install -r requirements.txt
+
+5. Download Models
+   The app needs the English language model for spaCy.
+   python -m spacy download en_core_web_sm
+
+6. Run Application
+   Start the Streamlit server:
+   streamlit run app.py
+
+   Access the app at: http://localhost:8501
+
+   If running on a remote server (e.g., AWS EC2), expose the port and bind to 0.0.0.0:
+   streamlit run app.py --server.port=8501 --server.address=0.0.0.0
+

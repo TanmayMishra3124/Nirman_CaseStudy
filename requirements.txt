@@ -1,0 +1,8 @@
+streamlit
+pandas
+openpyxl
+spacy
+sentence-transformers
+textblob
+numpy
+language-tool-python
